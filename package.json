@@ -1,0 +1,9 @@
+{
+  "name": "forth",
+  "version": "1.0.0",
+  "description": "Forth interpreter — stack-based threaded language",
+  "main": "forth.js",
+  "scripts": {
+    "test": "node --test forth.test.js"
+  }
+}
